@@ -1,0 +1,16 @@
+build/
+.wxprobe/
+__pycache__/
+.vs/
+
+*.pyc
+*.pyo
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+Debug/
+Release/
+x64/
+Win32/
